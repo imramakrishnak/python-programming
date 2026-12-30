@@ -266,3 +266,9 @@ Review the staged files before every push. This is a public repository: do not c
 - [ ] Complete and commit each lesson before advancing.
 
 All concepts and projects are planned unless explicitly marked complete.
+
+## Author
+
+**Ramakrishna Kommineni** — [GitHub](https://github.com/imramakrishnak)
+
+This repository is maintained as part of my independent learning and practical exploration of the Python programming language, scientific computing, data analysis, and data science.
