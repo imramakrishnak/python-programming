@@ -267,6 +267,12 @@ Review the staged files before every push. This is a public repository: do not c
 
 All concepts and projects are planned unless explicitly marked complete.
 
+## License and disclaimer
+
+- [CC BY 4.0](LICENSE) — original documentation, explanatory notes and diagrams.
+- [MIT License](LICENSE-CODE) — independently developed source code, scripts and examples.
+- [Disclaimer and licensing scope](DISCLAIMER.md) — independent personal work; provided as-is; verify before use; third-party rights and existing licenses remain intact.
+
 ## Author
 
 **Ramakrishna Kommineni** — [GitHub](https://github.com/imramakrishnak)
